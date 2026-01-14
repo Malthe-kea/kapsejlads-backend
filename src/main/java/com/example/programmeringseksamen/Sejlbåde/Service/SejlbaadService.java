@@ -23,11 +23,11 @@ public class SejlbaadService {
         return sejlbaadRepository.findAll();
     }
 
-    public void deleteSejlbaad(int id) {
+    public void deleteSejlbaad(Long id) {
         sejlbaadRepository.deleteById(id);
     }
 
-    public Sejlbaad updateSejlbaad(int id, Sejlbaad updatedSejlbaad) {
+    public Sejlbaad updateSejlbaad(Long id, Sejlbaad updatedSejlbaad) {
 
         Sejlbaad existing = sejlbaadRepository.findById(id)
                 .orElseThrow(() -> new RuntimeException("Sejlbaad not found"));

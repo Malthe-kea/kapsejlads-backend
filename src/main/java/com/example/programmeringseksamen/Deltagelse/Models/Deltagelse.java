@@ -19,10 +19,8 @@ public class Deltagelse {
     private int placering;
 
     @ManyToOne
-    @JoinColumn(name = "sejlbaad_id", nullable = false)
     private Sejlbaad sejlbaad;
 
     @ManyToOne
-    @JoinColumn(name = "kapsejlads_id", nullable = false)
     private Kapsejlads kapsejlads;
 }

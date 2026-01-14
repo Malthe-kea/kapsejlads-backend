@@ -32,13 +32,13 @@ public class SejlbaadController {
 
     @DeleteMapping("/{id}")
     @ResponseStatus(HttpStatus.OK)
-    public void deleteSejlbaad(@PathVariable int id) {
+    public void deleteSejlbaad(@PathVariable Long id) {
         sejlbaadService.deleteSejlbaad(id);
     }
 
     @PutMapping("/{id}")
     public ResponseEntity<Sejlbaad> updateSejlbaad(
-            @PathVariable int id,
+            @PathVariable Long id,
             @RequestBody Sejlbaad updatedSejlbaad) {
 
         Sejlbaad sejlbaad = sejlbaadService.updateSejlbaad(id, updatedSejlbaad);
