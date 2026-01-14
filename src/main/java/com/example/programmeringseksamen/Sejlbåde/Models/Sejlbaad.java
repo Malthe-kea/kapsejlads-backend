@@ -1,6 +1,6 @@
 package com.example.programmeringseksamen.Sejlbåde.Models;
 
-import com.example.programmeringseksamen.Deltagelse.Deltagelse;
+import com.example.programmeringseksamen.Deltagelse.Models.Deltagelse;
 import com.example.programmeringseksamen.Sejlbåde.Enum.SejlbaadType;
 import com.fasterxml.jackson.annotation.JsonBackReference;
 import jakarta.persistence.*;

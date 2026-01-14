@@ -26,4 +26,16 @@ public class SejlbaadService {
     public void deleteSejlbaad(int id) {
         sejlbaadRepository.deleteById(id);
     }
+
+    public Sejlbaad updateSejlbaad(int id, Sejlbaad updatedSejlbaad) {
+
+        Sejlbaad existing = sejlbaadRepository.findById(id)
+                .orElseThrow(() -> new RuntimeException("Sejlbaad not found"));
+
+        existing.setNavn(updatedSejlbaad.getNavn());
+        existing.setBaadType(updatedSejlbaad.getBaadType());
+
+        return sejlbaadRepository.save(existing);
+    }
+
 }

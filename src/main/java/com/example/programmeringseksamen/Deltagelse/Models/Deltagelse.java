@@ -1,4 +1,4 @@
-package com.example.programmeringseksamen.Deltagelse;
+package com.example.programmeringseksamen.Deltagelse.Models;
 
 import com.example.programmeringseksamen.Kapsejlads.Models.Kapsejlads;
 import com.example.programmeringseksamen.Sejlbåde.Models.Sejlbaad;

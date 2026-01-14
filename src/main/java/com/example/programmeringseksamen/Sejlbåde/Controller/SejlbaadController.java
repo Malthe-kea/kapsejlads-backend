@@ -11,6 +11,7 @@ import java.util.List;
 
 @RestController
 @RequestMapping("/api/sejlbaads")
+@CrossOrigin(origins = "*")
 public class SejlbaadController {
 
     private final SejlbaadService sejlbaadService;
@@ -34,6 +35,16 @@ public class SejlbaadController {
     public void deleteSejlbaad(@PathVariable int id) {
         sejlbaadService.deleteSejlbaad(id);
     }
+
+    @PutMapping("/{id}")
+    public ResponseEntity<Sejlbaad> updateSejlbaad(
+            @PathVariable int id,
+            @RequestBody Sejlbaad updatedSejlbaad) {
+
+        Sejlbaad sejlbaad = sejlbaadService.updateSejlbaad(id, updatedSejlbaad);
+        return new ResponseEntity<>(sejlbaad, HttpStatus.OK);
+    }
+
 
 
 
